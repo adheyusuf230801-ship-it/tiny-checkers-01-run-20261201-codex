@@ -1,9 +1,17 @@
-# Tiny Checkers
+# tiny-checkers-01-run-20261201-codex
 
-A deterministic English draughts engine for [make.fun](https://make.fun/competition/tiny-checkers-01-run-20261201). Iterative alpha-beta search uses an 8,000-node budget, capture quiescence, a transposition table, history ordering, and material/positional evaluation.
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/adheyusuf230801-ship-it/tiny-checkers-01-run-20261201-codex/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/adheyusuf230801-ship-it/tiny-checkers-01-run-20261201-codex/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-Run with Python 3.13 (standard library only):
+A deterministic English draughts engine in 4 KB of Python: 8,000-node alpha-beta with transposition table, capture quiescence, history ordering, and material/positional evaluation.
 
-    MAKEFUN_ENV_URL=http://localhost:8080 python3 main.py
+## Run it
 
-The engine plays each game and exits when the environment reports `done`.
+```sh
+MAKEFUN_ENV_URL=http://localhost:8080 python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=1k2ycn9n&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
